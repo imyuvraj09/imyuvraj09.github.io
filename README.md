@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=0A66C2&center=true&vCenter=true&width=500&lines=Yuvraj+Singh;Updated+Resume+📄" alt="Typing SVG" />
-
-<br/>
-
-### 📄 My Updated Professional Resume
+# 📄 Yuvraj Singh — Updated Resume
 
 <br/>
 
