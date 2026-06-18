@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Yuvraj Singh — Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'EB Garamond', 'Times New Roman', Georgia, serif;
+    font-size: 11pt;
+    line-height: 1.45;
+    color: #000;
+    background: #fff;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 36px 44px;
+  }
+
+  /* ── NAME ── */
+  .name {
+    text-align: center;
+    font-size: 22pt;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+  }
+
+  /* ── CONTACT LINE ── */
+  .contact {
+    text-align: center;
+    font-size: 10pt;
+    margin-bottom: 14px;
+  }
+  .contact a { color: #000; text-decoration: none; }
+  .contact a:hover { text-decoration: underline; }
+  .sep { margin: 0 5px; }
+
+  /* ── SECTION HEADER ── */
+  .section-header {
+    font-size: 11.5pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    border-bottom: 1.5px solid #000;
+    padding-bottom: 1px;
+    margin-top: 14px;
+    margin-bottom: 7px;
+  }
+
+  /* ── ENTRY ── */
+  .entry { margin-bottom: 10px; }
+  .entry:last-child { margin-bottom: 0; }
+
+  .entry-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .entry-org  { font-weight: 700; font-size: 11pt; }
+  .entry-date { font-size: 10.5pt; white-space: nowrap; flex-shrink: 0; }
+
+  .entry-role-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .entry-role { font-style: italic; font-size: 10.5pt; }
+  .entry-loc  { font-size: 10.5pt; white-space: nowrap; flex-shrink: 0; }
+
+  .entry-subtitle { font-weight: 700; font-size: 10.5pt; margin-top: 1px; }
+  .entry-stack    { font-size: 10pt; color: #111; margin-top: 1px; margin-bottom: 2px; }
+
+  ul { padding-left: 18px; margin-top: 4px; }
+  li { font-size: 10.5pt; margin-bottom: 2px; line-height: 1.45; }
+
+  /* ── EDUCATION ── */
+  .edu-block { margin-bottom: 5px; }
+  .edu-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .edu-school { font-weight: 700; font-size: 11pt; }
+  .edu-date   { font-size: 10.5pt; white-space: nowrap; flex-shrink: 0; }
+  .edu-detail { font-size: 10.5pt; }
+
+  /* ── SKILLS ── */
+  .skills-table { width: 100%; border-collapse: collapse; margin-top: 2px; }
+  .skills-table td { font-size: 10.5pt; padding: 1.5px 0; vertical-align: top; }
+  .skills-table td:first-child {
+    font-weight: 700;
+    white-space: nowrap;
+    padding-right: 10px;
+    width: 160px;
+  }
+
+  /* ── SUMMARY ── */
+  .summary-text { font-size: 10.5pt; line-height: 1.55; }
+
+  /* ── COURSEWORK ── */
+  .coursework-text { font-size: 10.5pt; line-height: 1.6; }
+
+  /* ── PRINT ── */
+  @media print {
+    body { padding: 20px 32px; }
+    a { color: #000 !important; text-decoration: none !important; }
+    @page { margin: 0.5in; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ══ NAME ══ -->
+<div class="name">YUVRAJ SINGH</div>
+
+<!-- ══ CONTACT ══ -->
+<div class="contact">
+  +91 9835235672
+  <span class="sep">•</span>
+  West Bengal, India
+  <span class="sep">•</span>
+  <a href="mailto:yuvrajsinghias09122004@gmail.com">yuvrajsinghias09122004@gmail.com</a>
+  <span class="sep">•</span>
+  <a href="https://linkedin.com/in/imyuvraj09" target="_blank">LinkedIn</a>
+  <span class="sep">•</span>
+  <a href="https://github.com/imyuvraj09" target="_blank">GitHub</a>
+  <span class="sep">•</span>
+  <a href="https://leetcode.com/u/imyuvraj09/" target="_blank">LeetCode</a>
+  <span class="sep">•</span>
+  <a href="https://www.hackerrank.com/profile/yuvrajsinghias01" target="_blank">HackerRank</a>
+</div>
+
+<!-- ══ PROFESSIONAL SUMMARY ══ -->
+<div class="section-header">Professional Summary</div>
+<p class="summary-text">
+  GATE (CS-IT) 2026 Qualified. Highly motivated and results-driven Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning, with a strong foundation in AI, ML, Java, Spring Boot, OOP, and data structures. Proven ability to build, train, and deploy machine learning models with hands-on experience in Python, Java, and C. Experienced in developing RAG-based AI pipelines, low-latency LLM inference systems, and full-stack AI applications. Committed to continuous learning and adapting to cutting-edge technologies to drive innovation and efficiency.
+</p>
+
+<!-- ══ EDUCATION ══ -->
+<div class="section-header">Education</div>
+
+<div class="edu-block">
+  <div class="edu-top">
+    <span class="edu-school">MCKV Institute of Engineering, West Bengal</span>
+    <span class="edu-date">2023 – 2027</span>
+  </div>
+  <div class="edu-detail">BTech in Computer Science &amp; Engineering (AI and ML) &nbsp;|&nbsp; CGPA: 9.55</div>
+</div>
+
+<div class="edu-block">
+  <div class="edu-top">
+    <span class="edu-school">Delhi Public School, Bokaro Steel City, Jharkhand</span>
+  </div>
+  <div class="edu-detail">Class XII – PCM (CBSE) &nbsp;|&nbsp; 70%</div>
+</div>
+
+<div class="edu-block">
+  <div class="edu-top">
+    <span class="edu-school">Saraswati Shishu Vidya Mandir, Bokaro Steel City, Jharkhand</span>
+  </div>
+  <div class="edu-detail">Class X (Jharkhand Academic Council) &nbsp;|&nbsp; 92%</div>
+</div>
+
+<!-- ══ TECHNICAL SKILLS ══ -->
+<div class="section-header">Technical Skills</div>
+<table class="skills-table">
+  <tr>
+    <td>Languages:</td>
+    <td>Python, Java (Spring Boot), C, HTML/CSS, JavaScript, CUDA, REST APIs</td>
+  </tr>
+  <tr>
+    <td>AI/ML/DL Frameworks:</td>
+    <td>scikit-learn, TensorFlow, Keras, LangChain, Hugging Face, FAISS, Streamlit</td>
+  </tr>
+  <tr>
+    <td>Domains:</td>
+    <td>Machine Learning, Deep Learning, NLP, Computer Vision, Generative AI, AI Agents, Prompt Engineering, RAG, LLM, High Performance Computing (CUDA)</td>
+  </tr>
+  <tr>
+    <td>Data &amp; Visualization:</td>
+    <td>Pandas, NumPy, Matplotlib, Seaborn</td>
+  </tr>
+  <tr>
+    <td>Cloud &amp; DevOps:</td>
+    <td>AWS, Git, GitHub</td>
+  </tr>
+  <tr>
+    <td>Databases:</td>
+    <td>SQL, AI Vector Search (Oracle)</td>
+  </tr>
+  <tr>
+    <td>Computer Vision:</td>
+    <td>OpenCV, Pillow</td>
+  </tr>
+  <tr>
+    <td>Networking:</td>
+    <td>CISCO Packet Tracer</td>
+  </tr>
+  <tr>
+    <td>Languages:</td>
+    <td>English (Professional), Hindi (Native), Bengali (Native)</td>
+  </tr>
+</table>
+
+<!-- ══ INTERNSHIP & INDUSTRIAL TRAINING ══ -->
+<div class="section-header">Internship &amp; Industrial Training Experience</div>
+
+<div class="entry">
+  <div class="entry-top">
+    <span class="entry-org">Gen AI for Gen Z – Intel Unnati Industrial Training</span>
+    <span class="entry-date">Jan 2026 – Present</span>
+  </div>
+  <div class="entry-role-line">
+    <span class="entry-role">Participant, Team-based AI Training Program</span>
+  </div>
+  <ul>
+    <li>Created an AI Education Tutor for remote India, reducing average LLM token consumption by 40% by strategically pruning context to optimize performance for rural users.</li>
+    <li>Spearheaded development of a low-latency inference pipeline with LangChain &amp; Hugging Face, trimming response time by ~30% against the baseline LLM deployment.</li>
+    <li>Coordinated with a cross-functional team of 4 over a 12-week sprint, shipping a fully operational Streamlit prototype on schedule.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-top">
+    <span class="entry-org">Infosys Springboard – AI Virtual Internship 6.0</span>
+    <span class="entry-date">Sep 2025 – Nov 2025</span>
+  </div>
+  <div class="entry-role-line">
+    <span class="entry-role">Artificial Intelligence Virtual Intern – Batch 3</span>
+    <span class="entry-loc">Remote</span>
+  </div>
+  <ul>
+    <li>Shortlisted from a nationwide applicant pool for Infosys Springboard Internship 6.0 – Batch 3, specializing in enterprise AI applications.</li>
+    <li>Navigated 3 intensive hands-on modules encompassing data science pipelines, enterprise AI tooling, and production software development workflows.</li>
+    <li>Sustained a 100% task completion rate across all assessments, lab exercises, and capstone submissions throughout the 10-week engagement.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-top">
+    <span class="entry-org">IBM – AI Agent Training Internship</span>
+    <span class="entry-date">Jul 2025 – Aug 2025</span>
+  </div>
+  <div class="entry-role-line">
+    <span class="entry-role">Artificial Intelligence Agent Training Intern</span>
+    <span class="entry-loc">Remote</span>
+  </div>
+  <ul>
+    <li>Mastered an intensive 4-week curriculum spanning Agentic AI architecture, multi-agent orchestration, and autonomous workflow automation.</li>
+    <li>Formulated and documented 2 end-to-end AI agent workflows showcasing autonomous task delegation and structured inter-agent communication.</li>
+    <li>Attained program certification by demonstrating measurable proficiency across 5 core competency areas in AI Agent design and deployment.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-top">
+    <span class="entry-org">India Space Labs – Summer Internship</span>
+    <span class="entry-date">Jun 2025 – Jul 2025</span>
+  </div>
+  <div class="entry-role-line">
+    <span class="entry-role">Technical Training Program</span>
+    <span class="entry-loc">Remote</span>
+  </div>
+  <ul>
+    <li>Underwent a rigorous 6-week technical training program in space technology applications and AI systems, earning formal certification upon completion.</li>
+    <li>Processed and interpreted 3+ domain-specific datasets across space-tech and AI verticals, surfacing actionable insights that informed 2 team simulations replicating real-world AI deployment scenarios.</li>
+  </ul>
+</div>
+
+<!-- ══ PROJECTS ══ -->
+<div class="section-header">Projects</div>
+
+<div class="entry">
+  <div class="entry-top">
+    <span class="entry-org">RAG-Enhanced LLM-Based Legal Assistant for Accessible Legal Knowledge in India</span>
+    <span class="entry-date">2026</span>
+  </div>
+  <div class="entry-stack">Python | LangChain | FAISS | Hugging Face | RAG | LLM APIs | Streamlit | Git</div>
+  <ul>
+    <li>Conceived and deployed a Retrieval-Augmented Generation (RAG) pipeline delivering accessible, explainable legal guidance to Indian citizens across regional languages.</li>
+    <li>Fused FAISS vector search with LLM-driven generation to surface contextually precise provisions from IPC, CrPC, and RTI document corpora.</li>
+    <li>Instituted explainability layers that distil dense legal language into plain-language summaries, broadening usability for non-specialist audiences.</li>
+    <li>Elevated retrieval precision and curbed hallucinations through strategic prompt chaining, iterative query reformulation, and optimized document chunking.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-top">
+    <span class="entry-org">AI Education Tutor for Remote India</span>
+    <span class="entry-date">2026</span>
+  </div>
+  <div class="entry-stack">Python | LLM APIs | LangChain | Hugging Face | Streamlit | Git</div>
+  <ul>
+    <li>Engineered a low-latency LLM inference pipeline optimized for low-bandwidth rural environments, implementing context pruning techniques to reduce token overhead by ~40% and improve response times by ~30%.</li>
+    <li>Streamlined input processing through aggressive context filtering and payload compression, yielding measurable gains in inference speed and throughput.</li>
+    <li>Prioritized scalable, connectivity-resilient AI deployment targeting Tier-3 cities and underserved remote communities across India.</li>
+  </ul>
+</div>
+
+<!-- ══ CERTIFICATIONS ══ -->
+<div class="section-header">Certifications &amp; Courses</div>
+<ul>
+  <li>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</li>
+  <li>Oracle Cloud Infrastructure 2025 Certified Generative AI Professional</li>
+  <li>Oracle AI Vector Search 2025 Certified Professional</li>
+  <li>Oracle Cloud Infrastructure 2025 Certified Data Science Professional</li>
+  <li>Google Cybersecurity Professional Certificate (Google, Jun 2025)</li>
+  <li>Introduction to Generative AI (Google, Jun 2025)</li>
+  <li>Introduction to AI &amp; Machine Learning with Python (IBM, Jun 2025)</li>
+  <li>Introduction to Natural Language Processing (Infosys Springboard, May 2025)</li>
+  <li>Introduction to Deep Learning and Prompt Engineering (Infosys Springboard, May 2025)</li>
+  <li>Python &amp; Java – Basic (HackerRank, Jun 2025)</li>
+  <li>Soft Skills (GeeksforGeeks, Jun 2025)</li>
+</ul>
+
+<!-- ══ RELEVANT COURSEWORK ══ -->
+<div class="section-header">Relevant Coursework</div>
+<p class="coursework-text">
+  Data Structure and Algorithms &nbsp;•&nbsp; Operating System &nbsp;•&nbsp; OOPS (Java) &nbsp;•&nbsp; Data Analysis and Visualization &nbsp;•&nbsp; Artificial Intelligence &amp; Machine Learning (Deep Learning, NLP, Computer Vision, Neural Networks) &nbsp;•&nbsp; Data Science &amp; Analytics &nbsp;•&nbsp; Cloud Computing (AWS) &nbsp;•&nbsp; High Performance Computing (CUDA) &nbsp;•&nbsp; Networking &nbsp;•&nbsp; Data Security and Authentication &nbsp;•&nbsp; Data Mining &nbsp;•&nbsp; DBMS (SQL)
+</p>
+
+<!-- ══ LEADERSHIP & EXTRACURRICULAR ══ -->
+<div class="section-header">Leadership &amp; Extracurricular</div>
+<ul>
+  <li>Google Developer Group (GDG) 2025 – Community Member, MCKVIE Campus</li>
+  <li>IETE (Institution of Electronics and Telecommunication Engineers) – Member, 2025</li>
+  <li>Campus Ambassador – E-Cell IIT Bombay – Team Member, 2024</li>
+  <li>Google Cloud &amp; NVIDIA Community – Team Member, 2025</li>
+  <li>HackerRank Orchestrate Hackathon 2026 – Rank 412</li>
+</ul>
+
+</body>
+</html>
